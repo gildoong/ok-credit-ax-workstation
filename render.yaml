@@ -3,7 +3,7 @@ services:
     name: ok-credit-ax-workstation
     runtime: docker
     plan: free
-    region: singapore
+    region: oregon
     healthCheckPath: /api/meta
     envVars:
       - key: OK_DISPLAY_NAMES
