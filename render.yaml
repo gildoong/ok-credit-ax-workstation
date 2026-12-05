@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: ok-credit-ax-workstation
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/meta
+    envVars:
+      - key: OK_DISPLAY_NAMES
+        value: real
+      - key: OK_LLM_PROVIDER
+        value: gemini

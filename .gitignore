@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.claude/
+.claude_launch_check
+web/node_modules/
+web/dist/
+data/ok_synthetic.db
+data/ANSWER_KEY_do_not_load.txt
+logs/
+eval/results/
+.env

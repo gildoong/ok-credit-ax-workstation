@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  }
+
+  body {
+    background-color: #F6F5F2;
+    color: #1F1D1B;
+    margin: 0;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Markdown prose styling inside Eut-tern chat responses */
+.agent-prose {
+  font-size: 0.925rem;
+  line-height: 1.68;
+  color: #262320;
+}
+.agent-prose p {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.agent-prose p:first-child {
+  margin-top: 0;
+}
+.agent-prose p:last-child {
+  margin-bottom: 0;
+}
+.agent-prose h1,
+.agent-prose h2,
+.agent-prose h3,
+.agent-prose h4 {
+  font-weight: 700;
+  color: #181615;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+  letter-spacing: -0.01em;
+}
+.agent-prose h3 {
+  font-size: 1rem;
+}
+.agent-prose ul,
+.agent-prose ol {
+  padding-left: 1.25rem;
+  margin: 0.45rem 0;
+}
+.agent-prose li {
+  margin: 0.2rem 0;
+}
+.agent-prose ul {
+  list-style-type: disc;
+}
+.agent-prose ol {
+  list-style-type: decimal;
+}
+.agent-prose strong {
+  font-weight: 650;
+  color: #141210;
+}
+.agent-prose code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.82em;
+  background: #F1EFEA;
+  border: 1px solid #E2DFD7;
+  padding: 0.12rem 0.35rem;
+  border-radius: 4px;
+  color: #C94300;
+}
+.agent-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.84rem;
+  font-variant-numeric: tabular-nums;
+}
+.agent-prose th,
+.agent-prose td {
+  border: 1px solid #E5E2DA;
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+}
+.agent-prose th {
+  background-color: #FAF9F6;
+  font-weight: 600;
+  color: #4A4540;
+}
+.agent-prose hr {
+  border: 0;
+  border-top: 1px solid #E6E3DC;
+  margin: 0.85rem 0;
+}
